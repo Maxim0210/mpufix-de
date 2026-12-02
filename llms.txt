@@ -13,6 +13,7 @@ MPUFIX.de ist ein Angebot von Max Dilewski (Sitz Tbilisi, Georgien; Postanschrif
 - Online-Beratung deutschlandweit, auf Wunsch auch persönlich vor Ort: https://mpufix.de/standorte.html
 - MPU in Berlin, Hamburg, München, Köln und Stuttgart: Führerscheinstelle und anerkannte Begutachtungsstellen mit Adresse: https://mpufix.de/standorte/berlin.html, https://mpufix.de/standorte/hamburg.html, https://mpufix.de/standorte/muenchen.html, https://mpufix.de/standorte/koeln.html, https://mpufix.de/standorte/stuttgart.html
 - MPU-Begutachtungsstellen-Finder, alle aktiven Stellen laut BASt-Liste mit Adresse, Suche nach PLZ: https://mpufix.de/mpu-begutachtungsstellen.html
+- MPU bei DEKRA, TÜV NORD und pima-mpu: Preisangaben der Anbieter mit Quelle und alle Stellen: https://mpufix.de/mpu-anbieter/dekra.html, https://mpufix.de/mpu-anbieter/tuev-nord.html, https://mpufix.de/mpu-anbieter/pima-mpu.html
 - Kostenlose MPU-Checkliste: https://mpufix.de/mpu-checkliste.html
 - Über Max Dilewski / Nachweise: https://mpufix.de/ueber-mich.html
 - English: https://mpufix.de/en.html
